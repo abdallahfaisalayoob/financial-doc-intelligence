@@ -1,0 +1,22 @@
+ACME SUPPLIES (PVT) LTD
+Tax ID: 1234567-8
+Plot 12, I-9 Industrial Area, Islamabad, Pakistan
+
+TAX INVOICE
+Invoice Number: INV-2024-042
+Invoice Date: 2024-03-15
+Due Date: 2024-04-14
+Bill To: Widget Traders
+Currency: PKR
+
+Description            Qty   Unit Price   Amount
+Steel bolts grade 8    100   5.00         500.00
+Copper wire 2.5mm      20    25.00        500.00
+
+Subtotal: 1000.00
+GST (17%): 170.00
+Shipping: 30.00
+Discount: 0.00
+Total: 1200.00
+Amount Paid: 0.00
+Balance Due: 1200.00

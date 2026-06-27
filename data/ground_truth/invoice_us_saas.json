@@ -1,0 +1,15 @@
+{
+  "source_file": "invoice_us_saas.txt",
+  "mime": "text/plain",
+  "fields": {
+    "doc_type": "invoice",
+    "currency": "USD",
+    "invoice_number": "CS-7781",
+    "issue_date": "2024-05-01",
+    "due_date": "2024-05-31",
+    "subtotal": 150.00,
+    "tax": 12.00,
+    "total": 162.00,
+    "issuer_name": "CloudStack Inc"
+  }
+}

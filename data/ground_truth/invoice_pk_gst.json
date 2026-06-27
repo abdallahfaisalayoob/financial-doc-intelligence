@@ -1,0 +1,15 @@
+{
+  "source_file": "invoice_pk_gst.txt",
+  "mime": "text/plain",
+  "fields": {
+    "doc_type": "invoice",
+    "currency": "PKR",
+    "invoice_number": "INV-2024-042",
+    "issue_date": "2024-03-15",
+    "due_date": "2024-04-14",
+    "subtotal": 1000.00,
+    "tax": 170.00,
+    "total": 1200.00,
+    "issuer_name": "ACME SUPPLIES (PVT) LTD"
+  }
+}

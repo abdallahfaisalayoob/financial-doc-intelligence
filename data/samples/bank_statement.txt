@@ -1,0 +1,12 @@
+First National Bank
+Bank Account Statement
+Account Number: 1234567890
+Period: 2024-05-01 to 2024-05-31
+Currency: USD
+Opening Balance: 1000.00
+Closing Balance: 1130.00
+
+Date Description Direction Amount Balance
+2024-05-03 Corner Cafe debit 50.00 950.00
+2024-05-10 Acme Payroll credit 200.00 1150.00
+2024-05-20 Grocery Mart debit 20.00 1130.00

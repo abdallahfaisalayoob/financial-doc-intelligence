@@ -1,0 +1,15 @@
+{
+  "source_file": "invoice_math_error.txt",
+  "mime": "text/plain",
+  "fields": {
+    "doc_type": "invoice",
+    "currency": "USD",
+    "invoice_number": "GBX-3310",
+    "issue_date": "2024-04-10",
+    "due_date": "2024-03-10",
+    "subtotal": 1250.00,
+    "tax": 62.50,
+    "total": 1800.00,
+    "issuer_name": "Globex Corporation"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source_file": "bank_statement.txt",
+  "mime": "text/plain",
+  "fields": {
+    "doc_type": "bank_statement",
+    "currency": "USD",
+    "invoice_number": null,
+    "issue_date": null,
+    "due_date": null,
+    "subtotal": null,
+    "tax": null,
+    "total": null,
+    "issuer_name": "First National Bank"
+  }
+}

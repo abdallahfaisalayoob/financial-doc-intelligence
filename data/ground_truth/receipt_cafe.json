@@ -1,0 +1,15 @@
+{
+  "source_file": "receipt_cafe.txt",
+  "mime": "text/plain",
+  "fields": {
+    "doc_type": "receipt",
+    "currency": "PKR",
+    "invoice_number": "R-5590",
+    "issue_date": "2024-06-02",
+    "due_date": null,
+    "subtotal": 1250.00,
+    "tax": 62.50,
+    "total": 1312.50,
+    "issuer_name": "The Corner Cafe"
+  }
+}

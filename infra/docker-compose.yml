@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: fdi
+      POSTGRES_PASSWORD: fdi
+      POSTGRES_DB: fdi
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fdi"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports: ["9000:9000", "9001:9001"]
+    volumes: ["miniodata:/data"]
+
+  api:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    environment:
+      FDI_DATABASE_URL: postgresql+psycopg://fdi:fdi@postgres:5432/fdi
+      FDI_REDIS_URL: redis://redis:6379/0
+      FDI_S3_ENDPOINT: http://minio:9000
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_started }
+      minio: { condition: service_started }
+
+  worker:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    command: celery -A app.workers.tasks.celery_app worker --loglevel=info
+    environment:
+      FDI_DATABASE_URL: postgresql+psycopg://fdi:fdi@postgres:5432/fdi
+      FDI_REDIS_URL: redis://redis:6379/0
+    depends_on:
+      redis: { condition: service_started }
+
+  web:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    ports: ["5173:5173"]
+    depends_on:
+      api: { condition: service_started }
+
+volumes:
+  pgdata:
+  miniodata:

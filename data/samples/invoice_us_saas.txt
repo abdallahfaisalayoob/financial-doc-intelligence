@@ -1,0 +1,22 @@
+CloudStack Inc
+Tax ID: 99-1234567
+500 Market St, San Francisco, CA, USA
+
+INVOICE
+Invoice Number: CS-7781
+Invoice Date: 2024-05-01
+Due Date: 2024-05-31
+Bill To: Northwind LLC
+Currency: USD
+
+Description                 Qty   Unit Price   Amount
+Pro plan software license   3     40.00        120.00
+Premium support add-on      1     30.00        30.00
+
+Subtotal: 150.00
+Tax (8%): 12.00
+Shipping: 0.00
+Discount: 0.00
+Total: 162.00
+Amount Paid: 162.00
+Balance Due: 0.00

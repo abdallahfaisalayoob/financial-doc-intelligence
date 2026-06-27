@@ -1,0 +1,17 @@
+The Corner Cafe
+42 High Street, Lahore
+Receipt
+
+Receipt No: R-5590
+Date: 2024-06-02
+Currency: PKR
+
+Description       Qty   Unit Price   Amount
+Cappuccino        2     450.00       900.00
+Blueberry muffin  1     350.00       350.00
+
+Subtotal: 1250.00
+Tax (5%): 62.50
+Total: 1312.50
+Amount Paid: 1312.50
+Balance Due: 0.00

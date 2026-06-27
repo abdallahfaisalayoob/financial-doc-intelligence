@@ -1,0 +1,22 @@
+Globex Corporation
+Tax ID: 55-9988776
+1 Globex Plaza, Dubai, UAE
+
+INVOICE
+Invoice Number: GBX-3310
+Invoice Date: 2024-04-10
+Due Date: 2024-03-10
+Bill To: Initech
+Currency: USD
+
+Description            Qty   Unit Price   Amount
+Consulting services    10    100.00       1000.00
+Travel reimbursement   1     250.00       250.00
+
+Subtotal: 1250.00
+Tax (5%): 62.50
+Shipping: 0.00
+Discount: 0.00
+Total: 1800.00
+Amount Paid: 0.00
+Balance Due: 1800.00
